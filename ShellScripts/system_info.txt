@@ -1,0 +1,29 @@
+================================
+       SYSTEM INFORMATION
+================================
+
+Date: Sun Dec  6 17:37:38 UTC 2026
+Hostname: ved
+Operating System:
+Ubuntu 26.04.1 LTS
+
+Kernel:
+6.18.58.1-microsoft-standard-WSL2
+
+CPU Information:
+CPU(s):                                  12
+Model name:                              AMD Ryzen 7 7445HS w/ Radeon 740M Graphics
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+NUMA node0 CPU(s):                       0-11
+
+Memory:
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       840Mi       6.1Gi        49Mi       694Mi       6.6Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdf       1007G  2.7G  953G   1% /
+
+================================
